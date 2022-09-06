@@ -1,11 +1,11 @@
-**## PAZARYERİ PROJESİ ALGORİTMASI**
+**##PAZARYERİ PROJESİ ALGORİTMASI**
 
 **Kullanıcılar:** Admin  ve Standart üye
 **Amac:**  Kişilerin elindeki kullanmadığı eşyaları program vasıtasıyla ihtiyaç sahiplerine ulaştırılması
 Programda iki taraf vardır; kullanmadığı eşyaları veren kişi, ve bu eşyalara ihtiyacı olan almak isteyen kişi, 
 
 
-**Kullanmadığı eşyalarını vermek isteyen kişiler; **
+**Kullanmadığı eşyalarını vermek isteyen kişiler;**
 
 * Öncelikle programa üye olmalı daha sonra eşyanın kategorisini belirler (kıyafet, çanta, ayakkabı , oyuncak, kitap vs)  daha sonra vermek istediği    eşyanın fotoğraflarını çeker sisteme yükler. 
 * İhtiyac sahibi kişiler sistem üzerinden ulaşana kadar bu eşyaları elinde tutması gerekir. 
