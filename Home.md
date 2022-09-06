@@ -20,11 +20,11 @@ Programda iki taraf vardır; kullanmadığı eşyaları veren kişi, ve bu eşya
 ***
 
 
-**Admin Login: **
+**Admin Login:**
 kullanıcı adı: esra
 password: 123
 
-**User Login: **
+**User Login:**
 kullanıcı adı: mstfyrlmz
 password: 123
 
