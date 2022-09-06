@@ -34,3 +34,9 @@ password: 123
 * ASP.NET CORE 5 İLE YAZILDI
 * RESİMLER CLOUDİNARY YAPISINDA TUTULUYOR.
 * ADMİN İLE İLGİLİ İŞLEMLER, MANAGEMENT AREA ALTINA ALINDI
+
+
+
+## DB VERİTABANI TASARIMI:
+
+![diagrm](https://user-images.githubusercontent.com/1282236/184863546-789cb5bc-6b3b-4e26-b7dc-236fe88a53a6.png)
