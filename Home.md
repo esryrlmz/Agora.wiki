@@ -1,4 +1,4 @@
-**##PAZARYERİ PROJESİ ALGORİTMASI**
+## **PAZARYERİ PROJESİ ALGORİTMASI**
 
 **Kullanıcılar:** Admin  ve Standart üye
 **Amac:**  Kişilerin elindeki kullanmadığı eşyaları program vasıtasıyla ihtiyaç sahiplerine ulaştırılması
