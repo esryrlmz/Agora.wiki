@@ -17,13 +17,14 @@ Programda iki taraf vardır; kullanmadığı eşyaları veren kişi, ve bu eşya
 *  İhtiyacı olan eşyayı almak için, veren kişinin konumunu gidip elden alabilir, ya da veren kişi ile irtibata geçip karsıdan ödemeli olarak kargo ettirebilir.
 
 
-Admin Login: 
 ***
+
+
+**Admin Login: **
 kullanıcı adı: esra 
 password: 123
 
-User Login:   
-***
+**User Login: **  
 kullanıcı adı: mstfyrlmz
 password: 123
 
